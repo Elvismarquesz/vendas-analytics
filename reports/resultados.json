@@ -1,0 +1,24 @@
+{
+  "kpis": {
+    "receita": 27574145.297,
+    "lucro": 8510578.526999999,
+    "margem": 0.30864342068749195,
+    "pedidos": 8918,
+    "ticket_medio": 3091.9651600134557,
+    "clientes": 300,
+    "unidades": 26823,
+    "desconto_medio": 0.06295694101816551
+  },
+  "crescimento": 0.28468521468299346,
+  "gini_clientes": 0.3961872132927087,
+  "best_model": "Híbrido Ridge+GBM",
+  "wape_mensal": 0.045147404749634815,
+  "k": 6,
+  "n_a": 23,
+  "n_prod": 40,
+  "n_anomalias": 3,
+  "ic_receita_diaria": [
+    35867.13050695965,
+    39706.33034502394
+  ]
+}
